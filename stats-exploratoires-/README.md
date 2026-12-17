@@ -63,10 +63,8 @@ Le notebook lit les données dans `catalogue/` (chemins relatifs) et enregistre 
 ## Répartition du travail
 
 | Membre | Contributions |
-|---|---|
-| [Hugo Martins] | [croisements, tests, conclusion] |
-| [Owen Lambert] | [fusion des fichiers, parties 0 à 3, README] |
-
+| Hugo Martins | Croisements, tests, conclusion |
+| Owen Lambert | Fusion des fichiers, parties 0 à 3, README |
 
 ## Usage de l'IA
 
@@ -80,4 +78,3 @@ chaque choix.
 ## Sources
 
 - OurAirports, *Open data downloads*, https://ourairports.com/data/ (domaine public).
-- [Recopier ici la citation qui figure en bas de la fiche du jeu `aeroports` dans le modèle du cours.]
